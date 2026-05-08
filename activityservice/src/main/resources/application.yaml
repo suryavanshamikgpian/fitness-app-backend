@@ -14,3 +14,11 @@ eureka:
   client:
     service-url:
       defaultZone: http://localhost:8761/eureka/
+
+rabbitmq:
+  exchange:
+    name: fitnessapp.exchange
+  queue:
+    name: activity.queue
+  routing:
+    key: activity.tracking
